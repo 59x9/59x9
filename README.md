@@ -1,4 +1,9 @@
-## Hi there 👋
+**AVISO**: Este **perfil** contém códigos de um amargurado, um "dev" aprendiz de Debian, que não deveriam ser lidos ou usado por ninguém. O conteúdo é composto por scripts Fish malucos, Gambiarras™️ em Python e automações que podem fazer seu PC ou servidor (*por favor não faça isso*) explodir. Devido ao seu conteúdo técnico questionável, este perfil não deve ser seguido por ninguém.
+
+Seja gentil comigo.
+
+>"im frend"</br>
+>— dremskiy
 
 <!--
 **59x9/59x9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
