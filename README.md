@@ -1,7 +1,9 @@
-**AVISO**: Este **perfil** contém códigos de um amargurado, um "dev" aprendiz de Debian, que não deveriam ser lidos ou usado por ninguém. O conteúdo é composto por scripts Fish malucos, Gambiarras™️ em Python e automações que podem fazer seu PC ou servidor (*por favor não faça isso*) explodir. Devido ao seu conteúdo técnico questionável, este perfil não deve ser seguido por ninguém.
-
+<h2 align="left">**AVISO**</h2>
+<p align="center">
+Este **perfil** contém códigos de um amargurado, um "dev" aprendiz de Debian, que não deveriam ser lidos ou usado por ninguém. O conteúdo é composto por scripts Fish malucos, Gambiarras™️ em Python e automações que podem fazer seu PC ou servidor (*por favor não faça isso*) explodir. Devido ao seu conteúdo técnico questionável, este perfil não deve ser seguido por ninguém.
+<br>
 Seja gentil comigo.
-
+</p>
 >"im frend"</br>
 >— dremskiy
 
